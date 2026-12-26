@@ -1,0 +1,3 @@
+{
+  "extends": "@ghub/config/tsconfig.base.json"
+}
