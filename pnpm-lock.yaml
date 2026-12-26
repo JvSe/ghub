@@ -81,6 +81,9 @@ importers:
       '@ghub/db':
         specifier: workspace:*
         version: link:../../packages/db
+      '@ghub/game':
+        specifier: workspace:*
+        version: link:../../packages/game
       '@ghub/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -172,6 +175,24 @@ importers:
       varlock:
         specifier: 'catalog:'
         version: 1.26.0
+
+  packages/game:
+    devDependencies:
+      '@types/react':
+        specifier: 'catalog:'
+        version: 19.3.4
+      '@types/react-dom':
+        specifier: 'catalog:'
+        version: 19.3.0(@types/react@19.3.4)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
 
   packages/ui:
     dependencies:
