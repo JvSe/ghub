@@ -154,6 +154,7 @@ export default function DocesDeVozinha({
         minHeight: 480,
         background: "#231f20",
         overflow: "hidden",
+        touchAction: "none",
         ...style,
       }}
     >
@@ -166,6 +167,7 @@ export default function DocesDeVozinha({
           width: "100%",
           height: "100%",
           outline: "none",
+          touchAction: "none",
         }}
       />
       {!ready && !error && (
