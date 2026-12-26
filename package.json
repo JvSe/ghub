@@ -16,7 +16,7 @@
     "db:generate": "pnpm --filter @ghub/db db:generate",
     "db:migrate": "turbo run db:migrate -F @ghub/db --",
     "env:generate": "varlock codegen --path ./apps/web/ && varlock codegen --path ./packages/db/",
-    "postinstall": "varlock codegen --path ./apps/web/ && varlock codegen --path ./packages/db/"
+    "postinstall": "varlock codegen --path ./apps/web/ && varlock codegen --path ./packages/db/ && pnpm --filter @ghub/db db:generate"
   },
   "dependencies": {
     "zod": "catalog:"
