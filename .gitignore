@@ -6,6 +6,10 @@ node_modules
 # Build outputs
 dist
 build
+!packages/game/public/**/Build/
+!packages/game/public/**/Build/**
+!apps/web/public/**/Build/
+!apps/web/public/**/Build/**
 *.tsbuildinfo
 
 # Generated files
