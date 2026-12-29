@@ -34,7 +34,7 @@ const BUILD_NAME = "doces-de-vozinha-webgl";
 const DEFAULT_BASE_PATH = "/doces-de-vozinha";
 
 export type DocesDeVozinhaProps = {
-  /** Pasta pública do build. No Next, copie `public/doces-de-vozinha` para o `public/` do app. */
+  /** Pasta pública do build. No Next, os arquivos ficam em `apps/web/public/doces-de-vozinha`. */
   basePath?: string;
   className?: string;
   style?: CSSProperties;

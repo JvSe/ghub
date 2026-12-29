@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "pnpm --filter @ghub/game copy-public",
     "dev": "next dev --port 3001",
+    "prebuild": "pnpm --filter @ghub/game copy-public",
     "build": "next build",
     "check-types": "tsc --noEmit",
     "start": "next start",

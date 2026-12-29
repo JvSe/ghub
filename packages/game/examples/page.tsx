@@ -1,4 +1,4 @@
-import DocesDeVozinha from "../src/DocesDeVozinha";
+import DocesDeVozinha from "@ghub/game";
 
 export default function JogoPage() {
   return (
