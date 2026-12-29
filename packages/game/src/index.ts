@@ -1,2 +1,2 @@
 export { default } from "./DocesDeVozinha";
-export type { DocesDeVozinhaProps } from "./DocesDeVozinha";
+export type { DocesDeVozinhaHandle, DocesDeVozinhaProps } from "./DocesDeVozinha";
